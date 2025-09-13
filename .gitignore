@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Development files
+create_icons.html
+
+# Temporary files
+*.tmp
+*.temp
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Node modules (if using npm in future)
+node_modules/
+
+# Build artifacts
+dist/
+build/
+
+# Chrome extension development
+*.pem
+*.crx
